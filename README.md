@@ -6,11 +6,11 @@ No programming experience is needed. Each exercise gives you a hint, a self-chec
 
 ## Quick start (Google Colab, no installation)
 
-1. Download this repository (**Code → Download ZIP**) and unzip it.
-2. Get the data file `export_Euglena-BioEng_20261130013849.zip` from your teaching assistant (see [`data/README.md`](data/README.md)).
-3. Go to [colab.research.google.com](https://colab.research.google.com) → *File → Upload notebook* → choose a notebook from `notebooks/`.
-4. Click the 📁 folder icon on the left and upload **`notebooks/pio_tools.py`** and the data zip.
-5. Run the cells from top to bottom with **Shift + Enter**.
+1. Click a **Open in Colab** button in the table below. The notebook opens directly in Colab.
+2. Run the first code cell: it downloads `pio_tools.py` for you.
+3. Click the 📁 folder icon on the left and upload the data file `export_Euglena-BioEng_20261130013849.zip` (get it from your teaching assistant, see [`data/README.md`](data/README.md)).
+4. Run the cells from top to bottom with **Shift + Enter**.
+5. To keep your work, use *File → Save a copy in Drive* in Colab.
 
 To run locally instead: `pip install -r requirements.txt`, put the data zip in `notebooks/`, and open the notebooks with Jupyter.
 
@@ -27,23 +27,23 @@ To run locally instead: `pip install -r requirements.txt`, put the data zip in `
 
 ## Notebooks
 
-| Notebook | Task | Course session |
+| Notebook | Task | Open |
 |---|---|---|
-| `01_cleaning_the_data` | Core task 1: clean the OD data, find artefacts, check starting absorbance | S3, S7–8 |
-| `02_growth_rate_and_reliability` | Core tasks 2–3: µmax, doubling time, sensitivity to blank, window and jump correction | S3 |
-| `03_A_effect_of_light` | Exploration A: light vs dark growth, three ODE models compared with AIC | S2, S3 |
-| `04_B_CO2_model` | Exploration B: ODE model of CO₂-limited growth, minimum kLa | S2 |
-| `05_C_carbon_budget` | Exploration C: carbon stock in the vial, CO₂ fixation estimate | — |
-| `06_D_FBA` | Exploration D: FBA with the *Synechocystis* iJN678 proxy model (COBRApy) | S4–6 |
-| `07_E_signal_processing` | Exploration E: effect of filters and window width on µmax | S3 |
-| `08_F_experiment_design` | Exploration F: designing a run that can measure CO₂ uptake efficiency | S2, S7–8 |
+| `01_cleaning_the_data` | Core task 1: clean the OD data, find artefacts, check starting absorbance | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/engkinandatama/pioreactor-euglena-practicum/blob/main/notebooks/01_cleaning_the_data.ipynb) |
+| `02_growth_rate_and_reliability` | Core tasks 2–3: µmax, doubling time, sensitivity to blank, window and jump correction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/engkinandatama/pioreactor-euglena-practicum/blob/main/notebooks/02_growth_rate_and_reliability.ipynb) |
+| `03_A_effect_of_light` | Exploration A: light vs dark growth, three ODE models compared with AIC | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/engkinandatama/pioreactor-euglena-practicum/blob/main/notebooks/03_A_effect_of_light.ipynb) |
+| `04_B_CO2_model` | Exploration B: ODE model of CO₂-limited growth, minimum kLa | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/engkinandatama/pioreactor-euglena-practicum/blob/main/notebooks/04_B_CO2_model.ipynb) |
+| `05_C_carbon_budget` | Exploration C: carbon stock in the vial, CO₂ fixation estimate | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/engkinandatama/pioreactor-euglena-practicum/blob/main/notebooks/05_C_carbon_budget.ipynb) |
+| `06_D_FBA` | Exploration D: FBA with the *Synechocystis* iJN678 proxy model (COBRApy) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/engkinandatama/pioreactor-euglena-practicum/blob/main/notebooks/06_D_FBA.ipynb) |
+| `07_E_signal_processing` | Exploration E: effect of filters and window width on µmax | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/engkinandatama/pioreactor-euglena-practicum/blob/main/notebooks/07_E_signal_processing.ipynb) |
+| `08_F_experiment_design` | Exploration F: designing a run that can measure CO₂ uptake efficiency | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/engkinandatama/pioreactor-euglena-practicum/blob/main/notebooks/08_F_experiment_design.ipynb) |
 
 **Start with notebook 01.** The jump times you discover there are needed in notebooks 02, 03 and 05. The other notebooks can be run in any order, so the work can be divided within the class.
 
 ## Repository layout
 
 ```
-notebooks/     the 8 notebooks + pio_tools.py (helper functions and answer checks)
+notebooks/     the 8 notebooks + pio_tools.py (helper functions and answer checks; downloaded automatically in Colab)
 data/          where the Pioreactor export goes (not included, see data/README.md)
 requirements.txt
 CITATION.cff
