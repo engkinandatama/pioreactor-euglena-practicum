@@ -1,0 +1,10 @@
+# data stays out of the repository
+*.zip
+data/*
+!data/README.md
+
+# outputs and caches
+*.csv
+iJN678.json
+__pycache__/
+.ipynb_checkpoints/
